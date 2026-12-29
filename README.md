@@ -33,11 +33,15 @@ flowchart LR
 
 ## Install
 
+`audio-reactive` is not on npm, because other libraries already cover most of it and its tuning follows Stims. Build and test it from a clone of [zz-plant/stims](https://github.com/zz-plant/stims):
+
 ```sh
-npm install audio-reactive
-# or
-bun add audio-reactive
+bun install --frozen-lockfile
+bun --cwd=packages/audio-reactive run build
+bun --cwd packages/audio-reactive test
 ```
+
+The examples below import it by package name, which resolves through the Bun workspace after installation. Outside the workspace, run the build above, then install the tarball that `npm pack` writes in `packages/audio-reactive`.
 
 Two entry points:
 
