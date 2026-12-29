@@ -33,7 +33,7 @@ flowchart LR
 
 ## Install
 
-`audio-reactive` is not on npm, because other libraries already cover most of it and its tuning follows Stims. Build and test it from a clone of [zz-plant/stims](https://github.com/zz-plant/stims):
+Build and test it from a clone of [zz-plant/stims](https://github.com/zz-plant/stims):
 
 ```sh
 bun install --frozen-lockfile
